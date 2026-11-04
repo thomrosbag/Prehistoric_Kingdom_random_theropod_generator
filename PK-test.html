@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prehistoric Kingdom</title>
+
+    <link rel="stylesheet" href="PK-style.css"> 
+
+    <Script src="PK-function.js"></script>
+
+    <script src="PK-database.js"></script>
+
+</head>
+
+<body>
+    
+    <h1>Prehistoric Kingdom Theropoda</h1>
+
+    <p id="buttons">
+        <button onclick="randomTheropod()">
+            Generate Random Theropod
+        </button>
+    </p>
+
+    <div id="DinosaurDisplay" style="display: none;">
+
+    <img
+        id="image"
+        src="IMG/PK Carcha.jpg"
+        alt="Theropod"
+    >
+
+    <h3 id="Species">
+        Carcharodontosaurus saharicus
+    </h3>
+
+
+    <details id="dinodetails">
+        <summary>Click here for more info</summary>
+    <div id="DinosaurInfo">
+        <h3>Average Size</h3>
+            <p>Length: <span id="Length"></span></p>
+            <p>Height: <span id="Height"></span></p>
+            <p>Weight: <span id="Weight"></span></p>
+
+        <h3>History</h3>
+            <p>Formation: <span id="Formation"></span></p>
+            <p>Era: <span id="Era"></span></p>
+            <p>Clade: <span id="Clade"></span></p>
+    </div>
+    </details>
+
+</body>
+</html>
