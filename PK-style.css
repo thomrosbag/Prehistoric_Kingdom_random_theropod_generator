@@ -1,0 +1,119 @@
+        h1
+        {
+            text-align: center;
+            text-decoration: underline;
+            font-size: 40px;
+            color: #97dd16;
+            background-size: auto;
+            background-position: center;
+            background-color: #302d2d;
+            border: #5c1717 10px solid;
+            border-radius: 10px;
+        }
+
+        img 
+        {
+            display: block;
+            margin: 20px auto;
+            width: 100%;
+            max-width: 600px;
+            height: 300px;
+            object-fit: contain;
+        }
+
+        body
+        {
+            font-family: Tahoma;
+            color: rgb(252, 251, 251);
+            background-image: url("IMG/Background for PK.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+        }
+
+        #buttons
+        {
+            text-align: center;
+            font-size: 20px;
+            margin-top: 20px;
+        }
+
+        #dinodetails  
+        {
+            text-align: center;
+            font-size: 20px;
+            margin-top: 20px;
+        }
+        
+        #DinosaurInfo 
+        {
+            max-width: 600px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #302d2d;
+            border-radius: 10px;
+        }
+
+        #DinosaurInfo h3 
+        {
+            text-align: center;
+            color: #65b8b1;
+        }
+
+        #DinosaurInfo p 
+        {
+            text-align: left;
+            font-size: 16px;
+            margin: 10px 0;
+        }
+
+        #Species 
+        {
+            text-align: center;
+        }
+
+        button 
+        {
+            display: block;
+            margin: 20px auto;
+            padding: 12px 25px;
+            font-size: 16px;
+            background-color: #367c80;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        button:hover 
+        {
+            background-color: #4ca5aa;
+        }
+
+        #DinosaurDisplay 
+        {
+            display: none;
+        }
+
+        
+        #dinodetails 
+        {
+            max-width: 700px;
+            margin: 20px auto;
+        }
+
+        #dinodetails summary 
+        {
+            text-align: center;
+            cursor: pointer;
+            padding: 10px;
+            background-color: rgba(40, 40, 40, 0.8);
+            border-radius: 8px;
+        }
+
+        #dinodetails summary:hover 
+        {
+            background-color: #367c80;
+        }
+
